@@ -1,0 +1,6 @@
+# Material crudo de los incidentes (logs, volcados): nunca se sube a git
+datos/
+*.log
+
+# macOS
+.DS_Store
